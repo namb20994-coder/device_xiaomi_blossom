@@ -59,11 +59,6 @@ PRODUCT_AAPT_CONFIG := xhdpi
 PRODUCT_AAPT_PREF_CONFIG := xhdpi
 PRODUCT_AAPT_PREBUILT_DPI := xhdpi hdpi
 
-# GMS
-ifeq ($(MIKU_GAPPS),true)
-GMS_MAKEFILE=gms_minimal.mk
-endif
-
 # HACK: Avoid usb crash
 PRODUCT_DEFAULT_PROPERTY_OVERRIDES := \
     persist.adb.nonblocking_ffs=0 \
@@ -497,18 +492,6 @@ PRODUCT_PROPERTY_OVERRIDES += \
 # Mobile data
 PRODUCT_PROPERTY_OVERRIDES += \
     ro.com.android.mobiledata=false
-
-# Miku UI - Performance mode
-PRODUCT_SYSTEM_EXT_PROPERTIES += \
-    ro.perfmode=true \
-    ro.perf.cluster1=0
-
-# Miku UI (not really) - optional apps
-# these shouldve been in source but eh
-ifeq ($(TARGET_SHIP_FOSSBROWSER),true)
-PRODUCT_PACKAGES += \
-    FOSSBrowser
-endif
 
 # Seccomp
 PRODUCT_COPY_FILES += \
