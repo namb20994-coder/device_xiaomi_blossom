@@ -201,6 +201,9 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     RevampedFMRadio
 
+# ViPER4AndroidFX
+$(call inherit-product, packages/apps/ViPER4AndroidFX/config.mk)
+
 # IMS
 PRODUCT_BOOT_JARS += \
     mediatek-common \
