@@ -197,6 +197,10 @@ PRODUCT_PACKAGES += \
     libpcap.vendor \
     android.hardware.radio-V1.4-java
 
+# FMRadio
+PRODUCT_PACKAGES += \
+    RevampedFMRadio
+
 # IMS
 PRODUCT_BOOT_JARS += \
     mediatek-common \
